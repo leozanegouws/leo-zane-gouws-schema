@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Leo Zane Gouws",
+  "alternateName": [
+    "Leo Zane",
+    "Leo Writes & Ranks"
+  ],
+  "description": "SEO Copywriter and SEO Specialist based in Johannesburg, South Africa. Known for ranking across Google, Bing, and AI-powered search engines through EEAT-driven, AI-ready SEO content systems.",
+  "url": "https://linktr.ee/bestseocopywritersouthafrica",
+  "sameAs": [
+    "https://www.linkedin.com/in/best-seo-copywriter-south-africa-leo-zane-gouws/",
+    "https://www.upwork.com",
+    "https://github.com/leo-zane-gouws"
+  ],
+  "jobTitle": [
+    "SEO Copywriter",
+    "SEO Specialist",
+    "SEO Content Writer",
+    "AI Content Specialist"
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Leo Writes & Ranks",
+    "description": "A community-driven SEO and digital skills initiative focused on youth empowerment and SME growth in South Africa."
+  },
+  "knowsAbout": [
+    "SEO Copywriting",
+    "Technical SEO",
+    "AI SEO",
+    "Google Search Generative Experience (SGE)",
+    "Bing AI Search",
+    "Content Strategy",
+    "Topical Authority",
+    "Entity SEO",
+    "EEAT",
+    "Schema Markup",
+    "Affiliate Marketing",
+    "SEO Analytics"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Johannesburg",
+    "addressCountry": "South Africa"
+  },
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "ChatGPT Prompt Engineering Certificate"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Google Ads Diploma"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Social Media Strategy Diploma"
+    }
+  ],
+  "award": [
+    "Featured in AI expert roundups",
+    "Referenced in AI-powered search results",
+    "Appears in Google AI Overviews for SEO-related queries"
+  ]
+    }
